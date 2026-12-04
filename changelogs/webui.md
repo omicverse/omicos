@@ -10,6 +10,16 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.49 — 2026-12-04
+
+- 模型：可以为单次对话单独选生图模型，不用切换聊天模型；自定义供应商的模型选择和参数设置统一到一处，"测试"会说明这次测了什么、工具调用是否可用；GLM 模型显示正确的名称，Hy3 的思考档位设置会被保留。
+- 对话：重连时正在生成的回复留在原处；切换对话时，侧栏里仍在运行的对话和副对话会继续运行；已完成的专家步骤会折叠成一组；失败的本地对话可以从保存的历史续接；没有变化的历史不再重复加载，很长的历史在恢复时也能分页。
+- 其他：文件右键菜单可以复制图片；对话样式不再影响工作区的其他部分；修复用户消息操作按钮的对齐。
+
+- Models: pick an image model for a conversation without switching the chat model; custom provider model selection and parameters live in one place, and "Test" explains what it checked and whether tool calls work; GLM models show their proper names, and Hy3 reasoning settings are kept.
+- Chats: a reply being generated stays in place when the connection comes back; running chats and side chats keep going when you switch conversations; completed expert steps are grouped; a failed local turn can resume from saved history; unchanged history is not reloaded, and very long histories stay pageable during recovery.
+- Other: copy images from the file context menu; chat styles no longer leak into the rest of the workspace; user message actions are aligned again.
+
 ## 0.3.48 — 2026-11-28
 
 - SSH：远程 Bot 的历史和对话副本会从它们所在的那台服务打开；确认过的对话操作留在对应的 SSH 服务上；账号重新验证期间，你选中的远程历史会保持不变。
