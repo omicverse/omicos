@@ -9,6 +9,20 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.30 — 2026-12-06
+
+- 模型：新增可选的"同轮编排"模式：规划模型先只读查看工作区并制定计划，执行模型按计划完成并沿用当前对话的工具权限和审批，最后由规划模型对照工具记录和文件复核，结果写回原回复。
+- 模型：Antigravity 账号的模型列表能正常显示账号可用的 Gemini 4 系列。
+- MCP：只读对话不再提供第三方 MCP 工具，第三方 MCP 的读写都需要 Auto 或 Full access；通过 Codex 调用第三方 MCP 工具时可以省略用不到的可选参数。
+- 命令行 `omicos exec`：交付前的核对还会检查从数据源提取出的数据是否按提取值原样使用。
+- 修复：当前项目内的云端检索不再混入其他项目的内容。
+
+- Models: an optional same-turn orchestration mode: a planner model inspects the workspace read-only and writes a plan, an executor model carries it out with the conversation's tool permissions and approvals, and the planner then reviews the result against the tool record and files before the answer is written back.
+- Models: Antigravity accounts now list the Gemini 4 models available to them.
+- MCP: read-only conversations no longer offer third-party MCP tools; reading or writing through them needs Auto or Full access. Through Codex, third-party MCP tools can be called without the optional arguments they do not need.
+- Command line `omicos exec`: the pre-delivery check also verifies that data extracted from a source are used exactly as extracted.
+- Fix: cloud recall within the current project no longer mixes in content from other projects.
+
 ## 0.5.29 — 2026-12-04
 
 - 模型：智谱 GLM-5.4、Step 5 / Step 5 Preview（Step Plan）、NVIDIA Nemotron Lightning、DeepSeek V4.1 Flash 1017、TokenHub Hy3、Ollama GPT-OSS 的思考档位和开关按各家要求正确传递；Ollama 按实际安装的模型判断是否支持思考。
