@@ -10,6 +10,16 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.50 — 2026-12-06
+
+- 模型：新增统一的编排模型选择器，在一处选好同一轮里协作的模型；断线重连或重新打开后，上次选的输出速度会被保留。
+- 对话：每个对话各自记住主导代理，副对话沿用来源对话的主导代理；工具消息和排队中的输入留在它们所属的对话里，切换对话后不会把旧的排队内容发出去。
+- SSH：重新创建的 SSH 连接会恢复原来的绑定，服务变更后历史记录仍可访问。
+
+- Models: one orchestration model picker for the models that work together in a turn; your output speed setting is kept across reconnects and restarts.
+- Chats: each conversation keeps its own lead agent, and side chats use the lead of the conversation they came from; tool messages and queued input stay with their own conversation, and stale queued input is not sent after you switch chats.
+- SSH: recreated SSH connections get their bindings back, and history stays reachable after the service changes.
+
 ## 0.3.49 — 2026-12-04
 
 - 模型：可以为单次对话单独选生图模型，不用切换聊天模型；自定义供应商的模型选择和参数设置统一到一处，"测试"会说明这次测了什么、工具调用是否可用；GLM 模型显示正确的名称，Hy3 的思考档位设置会被保留。
