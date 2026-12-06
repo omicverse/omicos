@@ -1438,10 +1438,24 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.49",
+    "latest": "0.3.50",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.50",
+        "date": "2026-12-06",
+        "zh": [
+          "模型：新增统一的编排模型选择器，在一处选好同一轮里协作的模型；断线重连或重新打开后，上次选的输出速度会被保留。",
+          "对话：每个对话各自记住主导代理，副对话沿用来源对话的主导代理；工具消息和排队中的输入留在它们所属的对话里，切换对话后不会把旧的排队内容发出去。",
+          "SSH：重新创建的 SSH 连接会恢复原来的绑定，服务变更后历史记录仍可访问。"
+        ],
+        "en": [
+          "Models: one orchestration model picker for the models that work together in a turn; your output speed setting is kept across reconnects and restarts.",
+          "Chats: each conversation keeps its own lead agent, and side chats use the lead of the conversation they came from; tool messages and queued input stay with their own conversation, and stale queued input is not sent after you switch chats.",
+          "SSH: recreated SSH connections get their bindings back, and history stays reachable after the service changes."
+        ]
+      },
       {
         "version": "0.3.49",
         "date": "2026-12-04",
