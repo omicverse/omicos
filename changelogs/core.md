@@ -9,6 +9,14 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.31 — 2026-12-07
+
+- 模型：自定义供应商的模型只返回 ID 时，会自动从公开模型目录（models.dev）补全思考档位等能力，不再误显示"当前模型不支持"；目录每天同步一次，离线时沿用已保存的信息。
+- 修复：Windows 上查询主机名不再反复启动子进程。
+
+- Models: when a custom provider lists only model IDs, capabilities such as reasoning levels are filled in from the public models.dev catalog instead of showing "not supported"; the catalog syncs daily and the saved copy is used offline.
+- Fix: on Windows, looking up the host name no longer keeps starting a child process.
+
 ## 0.5.30 — 2026-12-06
 
 - 模型：新增可选的"同轮编排"模式：规划模型先只读查看工作区并制定计划，执行模型按计划完成并沿用当前对话的工具权限和审批，最后由规划模型对照工具记录和文件复核，结果写回原回复。
