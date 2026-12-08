@@ -9,6 +9,14 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.32 — 2026-12-08
+
+- 模型：MiniMax M Plan 国内套餐直连官方端点时，会从公开模型目录取得模型的上下文窗口，不再退回 32K；Antigravity 账号某组周额度用尽时，额度面板显示正确，不再逐个模型重复查询。
+- SSH：同时进行的两次远程离线安装或更新不再互相覆盖暂存文件，避免"Text file busy"和更新失败后文件被改写。
+
+- Models: MiniMax M Plan (China) connected directly to the official endpoint now takes each model's context window from the public model catalog instead of falling back to 32K; when an Antigravity quota group runs out for the week, the usage panel shows it correctly without querying model by model.
+- SSH: two remote offline installs or updates running at the same time no longer overwrite each other's staging file, which caused "Text file busy" and could rewrite files after a failed update.
+
 ## 0.5.31 — 2026-12-07
 
 - 模型：自定义供应商的模型只返回 ID 时，会自动从公开模型目录（models.dev）补全思考档位等能力，不再误显示"当前模型不支持"；目录每天同步一次，离线时沿用已保存的信息。
