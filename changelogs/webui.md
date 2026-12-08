@@ -10,6 +10,14 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.52 — 2026-12-08
+
+- 受邀云算力内测用户可查看已经到账的体验额度，并从通知直接进入云算力页面。通知仅对获赠账号显示，关闭后不重复打扰。
+- 通知说明算力钱包的使用范围，以及额度用完后不会自动充值或从支付账户扣款。
+
+- Invited cloud-compute beta users can see their credited trial allowance and open cloud compute directly from the notice. Only credited accounts see it, and dismissing it prevents repeated prompts.
+- The notice explains what the compute wallet covers and that running out of credits does not trigger an automatic top-up or payment-account charge.
+
 ## 0.3.51 — 2026-12-07
 
 - 模型：自定义供应商的模型会自动识别思考档位等能力（需配合 Core 0.5.31 及以上），不再误显示"当前模型不支持"；只有保存过审阅思考档位的对话才会带上该设置。
