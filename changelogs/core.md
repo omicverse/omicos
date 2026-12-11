@@ -9,6 +9,16 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.33 — 2026-12-12
+
+- SSH：更新你选中的远程 Core 后，会在原位置用原来的工作目录、参数和启动环境重启它，确认新进程、端口、账号和版本都就绪后再连接，不再连到一个缺少原有对话的新实例；SSH 对话失败时，诊断信息会写明失败的类别。
+- 模型：经本地中转调用模型时，断线重连有明确的等待上限，并在确认后才发送请求，不再无限等待或丢请求。
+- 修复：自动压缩上下文时，如果摘要请求本身超出上限，会分段摘要后再合并，不再让这一轮直接失败。
+
+- SSH: after updating the remote Core you selected, it is restarted in place with its original working directory, arguments and launch environment, and the app reconnects only once the new process, port, account and version are confirmed, instead of attaching to a fresh instance without your conversations; SSH conversation failures are classified in diagnostics.
+- Models: when models are reached through the local relay, reconnects have a bounded wait and requests are sent only after the reconnect is confirmed, so nothing hangs indefinitely or gets lost.
+- Fix: if the summary request of automatic context compaction is itself too large, the context is summarised in parts and merged instead of failing the turn.
+
 ## 0.5.32 — 2026-12-08
 
 - 模型：MiniMax M Plan 国内套餐直连官方端点时，会从公开模型目录取得模型的上下文窗口，不再退回 32K；Antigravity 账号某组周额度用尽时，额度面板显示正确，不再逐个模型重复查询。
