@@ -10,6 +10,12 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.53 — 2026-12-11
+
+- SSH：远程 Core 更新后会自动重新连接到你选中的那一个；如果重启后无法确认它已就绪，会请你重新选择，而不是连到别的 Core 上。需配合 Core 0.5.33 及以上。
+
+- SSH: after a remote Core update the app reconnects to the Core you selected; if its restart cannot be confirmed, you are asked to choose again instead of being attached to another Core. Needs Core 0.5.33 or later.
+
 ## 0.3.52 — 2026-12-08
 
 - 受邀云算力内测用户可查看已经到账的体验额度，并从通知直接进入云算力页面。通知仅对获赠账号显示，关闭后不重复打扰。
