@@ -2,10 +2,24 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.32",
+    "latest": "0.5.33",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.33",
+        "date": "2026-12-12",
+        "zh": [
+          "SSH：更新你选中的远程 Core 后，会在原位置用原来的工作目录、参数和启动环境重启它，确认新进程、端口、账号和版本都就绪后再连接，不再连到一个缺少原有对话的新实例；SSH 对话失败时，诊断信息会写明失败的类别。",
+          "模型：经本地中转调用模型时，断线重连有明确的等待上限，并在确认后才发送请求，不再无限等待或丢请求。",
+          "修复：自动压缩上下文时，如果摘要请求本身超出上限，会分段摘要后再合并，不再让这一轮直接失败。"
+        ],
+        "en": [
+          "SSH: after updating the remote Core you selected, it is restarted in place with its original working directory, arguments and launch environment, and the app reconnects only once the new process, port, account and version are confirmed, instead of attaching to a fresh instance without your conversations; SSH conversation failures are classified in diagnostics.",
+          "Models: when models are reached through the local relay, reconnects have a bounded wait and requests are sent only after the reconnect is confirmed, so nothing hangs indefinitely or gets lost.",
+          "Fix: if the summary request of automatic context compaction is itself too large, the context is summarised in parts and merged instead of failing the turn."
+        ]
+      },
       {
         "version": "0.5.32",
         "date": "2026-12-08",
