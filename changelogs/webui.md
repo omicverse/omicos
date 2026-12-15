@@ -10,6 +10,18 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.54 — 2026-12-15
+
+- 模型：模型选择器改为搜索优先的单列面板，可跨供应商搜索模型名，按国产、国际、免费等筛选，并在顶部列出最近使用；供应商显示真实图标。
+- 云算力：专属云环境准备失败时会如实显示为环境准备失败，不再误报为调度已暂停。
+- 上下文用量：圆环和明细按当前对话实际使用的角色统计，不再混入其他角色的开销。
+- SSH：更新或重连时会核对仍是原来的工作区 Core；把对话移入项目要等远端确认后才更新侧栏，失败时保留原分组并提示重试。完整保护需配合下一版 Core。
+
+- Models: the model picker is now a single search-first list that searches model names across providers, filters by domestic, international, free and more, and shows recently used models at the top; providers show their real logos.
+- Cloud compute: when a private cloud environment fails to prepare, it now says so instead of reporting that dispatch is paused.
+- Context usage: the ring and its breakdown count only the role the conversation is actually using, without costs from other roles.
+- SSH: updates and reconnects check that you are still on the same workspace Core; moving a conversation into a project updates the sidebar only after the remote confirms, and keeps the old group with a retry prompt if it fails. Full protection needs the next Core release.
+
 ## 0.3.53 — 2026-12-11
 
 - SSH：远程 Core 更新后会自动重新连接到你选中的那一个；如果重启后无法确认它已就绪，会请你重新选择，而不是连到别的 Core 上。需配合 Core 0.5.33 及以上。
