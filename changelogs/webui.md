@@ -10,6 +10,14 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.56 — 2026-12-16
+
+- Bot：Bot 把活交给其他 Bot 后，对话底部会显示「已交给谁处理 · 已等几分钟」，不用再猜它是不是还在办。需配合下一版 Core。
+- 项目：浏览器存储空间满时，对话所属的项目分组也会保留，不再丢失。
+
+- Bots: after a bot hands work to another bot, the chat shows who has it and how long it has been waiting, so you no longer have to guess whether it is still in progress. Needs the next Core release.
+- Projects: conversations keep their project groups even when browser storage is full.
+
 ## 0.3.55 — 2026-12-16
 
 - 模型：选择器的「最近使用」会从你最近的对话里补充模型，升级后第一次打开也不再是空的。
