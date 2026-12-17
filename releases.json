@@ -2,10 +2,28 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.35",
+    "latest": "0.5.36",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.36",
+        "date": "2026-12-18",
+        "zh": [
+          "电脑操控：直接桌面面板可以用语音下指令，按住说话、松开就执行；也可以开启一直听，只执行对它说的话，跳过旁边的谈话。语音识别每天有免费额度，不同套餐额度不同，用完后按点数计费。配合 webui 0.3.58 及以上。",
+          "搜索：本机和 SSH 上的历史对话都可以按消息内容和文件名搜索；按\"我的提问\"筛选时先筛再截断，结果不再漏。",
+          "SSH：远程 Core 恢复期间复用已登录的连接，打开文件时复用读取连接；慢速连接上升级时，能力检查之后不会断开。",
+          "更新：下载更新前先检查安装目录能不能写入，不再下载完才失败。",
+          "修复：输出被重定向后前台回复不再丢失；长对话的滚动压缩有上限，不完整的检查点不再被采用。"
+        ],
+        "en": [
+          "Computer use: the direct desktop panel takes voice requests: hold to talk and it runs when you let go, or turn on always-listening and it acts only on what is said to it, skipping talk around you. Speech recognition has a free daily allowance that depends on your plan, then uses compute credits. Works with webui 0.3.58 or later.",
+          "Search: local and SSH chat history can be searched by message text and file name; filtering to your own questions now happens before the result limit, so nothing is dropped.",
+          "SSH: a recovering remote Core reuses the signed-in connection, opening files reuses read connections, and slow upgrades stay connected after the capability check.",
+          "Updates: the install folder is checked for write access before an update downloads, instead of failing after the download.",
+          "Fixes: foreground replies survive output redirection; rolling compaction of long chats is bounded, and incomplete checkpoints are no longer used."
+        ]
+      },
       {
         "version": "0.5.35",
         "date": "2026-12-17",
