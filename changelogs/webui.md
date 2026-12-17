@@ -10,6 +10,16 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.57 — 2026-12-17
+
+- Bot：一回合没做成时，会用一句话说明原因并提供「重试」按钮，不再只留下一段报错。
+- Bot：发给 Bot 的密码、密钥或证件号会存成这台电脑上的密码卡，Bot 只看到占位符；点卡片可以在本机查看或删除。需配合下一版 Core。
+- 电脑操控：可以把一整件桌面操作直接交给 OmicOS，在后台完成并显示进度；敏感操作前会先请你确认。需配合下一版 Core。
+
+- Bots: when a turn fails, the chat says why in one sentence and offers Retry instead of leaving a raw error.
+- Bots: a password, key or ID number you send a bot is kept as a password card on this computer and the bot sees only a placeholder; open the card to view or delete it here. Needs the next Core release.
+- Computer use: hand a whole desktop task to OmicOS and it works in the background with live progress, asking you before anything sensitive. Needs the next Core release.
+
 ## 0.3.56 — 2026-12-16
 
 - Bot：Bot 把活交给其他 Bot 后，对话底部会显示「已交给谁处理 · 已等几分钟」，不用再猜它是不是还在办。需配合下一版 Core。
