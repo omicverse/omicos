@@ -1510,10 +1510,24 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.56",
+    "latest": "0.3.57",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.57",
+        "date": "2026-12-17",
+        "zh": [
+          "Bot：一回合没做成时，会用一句话说明原因并提供「重试」按钮，不再只留下一段报错。",
+          "Bot：发给 Bot 的密码、密钥或证件号会存成这台电脑上的密码卡，Bot 只看到占位符；点卡片可以在本机查看或删除。需配合下一版 Core。",
+          "电脑操控：可以把一整件桌面操作直接交给 OmicOS，在后台完成并显示进度；敏感操作前会先请你确认。需配合下一版 Core。"
+        ],
+        "en": [
+          "Bots: when a turn fails, the chat says why in one sentence and offers Retry instead of leaving a raw error.",
+          "Bots: a password, key or ID number you send a bot is kept as a password card on this computer and the bot sees only a placeholder; open the card to view or delete it here. Needs the next Core release.",
+          "Computer use: hand a whole desktop task to OmicOS and it works in the background with live progress, asking you before anything sensitive. Needs the next Core release."
+        ]
+      },
       {
         "version": "0.3.56",
         "date": "2026-12-16",
