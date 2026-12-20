@@ -9,6 +9,26 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.37 — 2026-12-20
+
+- Bot 自动回合会停：空闲巡检连续 5 次没话可说，间隔就逐次翻倍，最长一天；你发一条消息就恢复。自动唤醒连续失败 3 次会暂停，只提醒一次，重启后仍保持暂停，可在详情里点「恢复」。对话太长时先换到新的一段再唤醒。可以给每个 Bot 设每日 token 上限，替它做的审批判断、记忆整理和换段交接也算在内。
+- Bot 消息流：可以让它旁听群里没点到它的讨论，接收其他 Bot 分享的发现、新邮件和 GitHub 动态、云任务和流程结束的通知。推来的消息只说发生了什么，做不做由它自己判断。全部默认关闭。
+- Bot 经历：被拒绝、被打回、被纠正、任务成功或失败都会原样记下；打开开关后，新一段对话会带上最相关的几条。
+- Bot 结论和分歧：结论分四档证据等级，被推翻时会提醒依赖它的结论重新看；群目标的阶段可以设成由你确认，或必须有独立验证的结论；分歧只能用新证据关闭。默认关闭。
+- Bot 目标：可以给单个 Bot 定目标和约定范围，改目标要写理由和证据，用到上限就停下来问你；夜间产生的候选方向会交给负责的 Bot，编号问你，回「采纳 N」即可。默认关闭。
+- 以上配合 webui 0.3.59 及以上。
+- macOS：需要授权时会主动弹出系统的权限窗口。
+- 修复：文件夹不存在时从最近的上级目录解析；SSH 隔离实例的身份不再随隧道路由变化；本机代理会话正确复用工作目录。
+
+- Bot automatic turns that stop: after five idle looks in a row with nothing to say, the time between them doubles each time, up to a day; your next message resets it. After three automatic wake-ups fail in a row they pause, you are told once, the pause survives a restart, and you can resume in the bot's details. An overlong chat moves to a fresh segment before the next wake-up. Each bot can get a daily token cap that also counts the reviews, memory upkeep and segment handoffs made for it.
+- Bot message flow: a bot can listen in on group talk it was not named in, and receive findings other bots share, new mail and GitHub activity, and finished cloud tasks and flows. These messages only say what happened; the bot decides whether to act. All off by default.
+- Bot experience: being turned down, sent back or corrected, and tasks that succeed or fail, are recorded as they happen; with the switch on, a new segment starts with the most relevant of them.
+- Bot claims and disputes: claims carry one of four evidence levels, and overturning one flags the claims that rest on it; a group-goal stage can require your confirmation or an independently verified claim; a dispute closes only on new evidence. Off by default.
+- Bot goals: give a single bot goals and an agreed scope; changing a goal needs a reason and evidence, and at the limit it stops and asks you. Candidate directions from the nightly reflection go to the responsible bot, which asks you about them by number; reply "adopt N". Off by default.
+- All of the above works with webui 0.3.59 or later.
+- macOS: OmicOS now opens the system permission windows when it needs access.
+- Fixes: a missing folder resolves from its nearest existing parent; an isolated SSH instance keeps its identity whatever the tunnel routing; local agent sessions reuse their workspace correctly.
+
 ## 0.5.36 — 2026-12-18
 
 - 电脑操控：直接桌面面板可以用语音下指令，按住说话、松开就执行；也可以开启一直听，只执行对它说的话，跳过旁边的谈话。语音识别每天有免费额度，不同套餐额度不同，用完后按点数计费。配合 webui 0.3.58 及以上。

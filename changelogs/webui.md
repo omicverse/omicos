@@ -10,6 +10,20 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.59 — 2026-12-20
+
+- Bot 唤醒：自动唤醒暂停时会写明原因，可以一键恢复；能看到近几天自动回合的结果，还能给每个 Bot 设每日 token 上限。
+- Bot 订阅：可以让它旁听群里没点到它的讨论，接收其他 Bot 的发现、新邮件和 GitHub 动态、任务结束的通知，全部默认关闭。
+- Bot 新增「经历」「结论」「目标」：看它记下的经历；看结论的证据等级和未决分歧；给它定目标，审批它申请扩大的范围；群目标的阶段可以由你确认或打回。
+- 修复：对话里工作区图片改写后的 Markdown 会正确清理；编辑连接后 SSH 历史不再丢失。
+- 配合 Core 0.5.37 及以上。
+
+- Bot wake-ups: when automatic wake-ups pause you see why and can resume them in one click; recent automatic turns are tallied, and each bot can get a daily token cap.
+- Bot subscriptions: let a bot listen in on group talk it was not named in, and receive other bots' findings, new mail and GitHub activity, and finished tasks. All off by default.
+- New bot pages for experience, claims and goals: see what it went through, the evidence level of its claims and open disputes, set its goals and approve wider scope; you can confirm or send back group-goal stages.
+- Fixes: markdown is cleaned after workspace image rewrites in chats, and SSH history survives editing a connection.
+- Works with Core 0.5.37 or later.
+
 ## 0.3.58 — 2026-12-18
 
 - 电脑操控：直接桌面面板支持语音，按住说话，松开就执行；也可以开启一直听，只执行对它说的话。配合 Core 0.5.36 及以上。
