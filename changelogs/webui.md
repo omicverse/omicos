@@ -10,6 +10,18 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.61 — 2026-12-21
+
+- 新执行模式「智能审核」：日常安全的操作自动放行，有风险的先由本轮对话的模型审一次；花钱、对外发消息、推送或发布、大范围删除仍然问你（你点过「本会话允许」的除外）。每个自动决定都在对话里留一条，模式按钮旁显示批准和拦下的次数。配合 Core 0.5.38 及以上。
+- 后台运行的 shell 命令显示为回执，每条一行进度；超时时会说明哪些进程是有意保留的。
+- 后台任务会显示是哪个智能体在跑，发给它的消息显示为排队中。
+- 界面语言默认跟随系统，直到你自己选一种；上下文用量和明细保持一致。
+
+- New execution mode, Smart review: everyday safe steps run on their own, and risky ones are first checked by this turn's model. Spending, sending messages, pushing or publishing and large deletes still ask you, unless you allowed that tool for the session. Every automatic decision leaves a row in the chat, with approved and blocked counts by the mode button. Works with Core 0.5.38 or later.
+- Shell commands run in the background show as a receipt with one progress row each; a timeout says which processes it deliberately kept.
+- A background task shows which agent runs it, and messages sent to it show as queued.
+- The interface language follows the system until you pick one, and context usage stays in step with its breakdown.
+
 ## 0.3.60 — 2026-12-21
 
 - 对话：很宽的 Markdown 表格可以左右滚动查看，不再撑出消息区。
