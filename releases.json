@@ -1590,10 +1590,28 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.61",
+    "latest": "0.3.62",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.62",
+        "date": "2026-12-22",
+        "zh": [
+          "免费云模型恢复可用。它回复慢的时候，输入框上方会提示：充值云算力点数后可以换用更快的付费云模型，点一下就去充值或切换。",
+          "模型选择里 omicOS 云端排在最前面。",
+          "回复因内容过滤中断时，错误卡片会说明原因，并提示检查问题和引用内容后再试。",
+          "被拒绝的工具调用不再显示绿色对勾；点数最多显示两位小数；云端任务超过 50 条时显示「50+」。",
+          "注册和激活页面跟随界面语言。"
+        ],
+        "en": [
+          "The free cloud model works again. When it is slow, a notice above the composer offers a faster paid cloud model: one click to top up compute credits or switch.",
+          "omicOS Cloud now comes first in the model picker.",
+          "When a reply stops because of content filtering, the error card says so and suggests checking the question and quoted content before retrying.",
+          "A refused tool call no longer shows a green check, credits show at most two decimals, and more than 50 cloud tasks read \"50+\".",
+          "The sign-up and activation screens follow the interface language."
+        ]
+      },
       {
         "version": "0.3.61",
         "date": "2026-12-21",
