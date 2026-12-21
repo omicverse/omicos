@@ -2,10 +2,30 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.37",
+    "latest": "0.5.38",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.38",
+        "date": "2026-12-21",
+        "zh": [
+          "新执行模式「智能审核」：日常安全的操作自动放行，有风险的先由本轮对话的模型审一次；花钱、对外发消息、推送或发布、大范围删除和系统级改动仍然由你确认（你点过「本会话允许」的除外）。每个自动决定都在对话里留一条记录。配合 webui 0.3.61 及以上。",
+          "「可执行」模式下，联网抓取网页、云算力花钱、定时任务和生成图片现在也会先问你；在这个模式下运行的 Bot 也一样，设了审核者的由审核者先判。",
+          "网络：启动时如果设置的本机代理已经失效，会自动改用系统代理，不再一直连不上；配合 webui 的「跟随系统代理」。",
+          "命令行：shell 命令可以在后台执行并拿到回执；空闲超时只清理该清理的任务。",
+          "云算力：提交被服务端拒绝时，会写明是哪个字段不对。",
+          "修复：委派出去的子任务因模型服务出错停下后，可以接着续跑；Antigravity 的 Gemini 模型拿不到上下文窗口大小时改用正确的默认值。"
+        ],
+        "en": [
+          "New execution mode, Smart review: everyday safe steps run on their own, and risky ones are first checked by this turn's model. Spending, sending messages, pushing or publishing, large deletes and system-level changes still ask you, unless you allowed that tool for the session. Every automatic decision leaves a record in the chat. Works with webui 0.3.61 or later.",
+          "In the \"can execute\" mode, fetching web pages, spending on cloud compute, scheduled tasks and image generation now ask you first too. Bots running in this mode do the same, and a bot with a reviewer has the reviewer decide first.",
+          "Network: if the local proxy you set is no longer running at startup, OmicOS switches to the system proxy instead of failing to connect; this pairs with \"follow system proxy\" in the webui.",
+          "Command line: shell commands can run in the background and return a receipt, and the idle-timeout sweep only clears what it should.",
+          "Cloud compute: when the server rejects a submission, the message names the field that was wrong.",
+          "Fixes: a delegated subtask stopped by a model-service error can be resumed; Antigravity Gemini models fall back to the right context window size when none is reported."
+        ]
+      },
       {
         "version": "0.5.37",
         "date": "2026-12-20",
