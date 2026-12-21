@@ -10,6 +10,20 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.62 — 2026-12-22
+
+- 免费云模型恢复可用。它回复慢的时候，输入框上方会提示：充值云算力点数后可以换用更快的付费云模型，点一下就去充值或切换。
+- 模型选择里 omicOS 云端排在最前面。
+- 回复因内容过滤中断时，错误卡片会说明原因，并提示检查问题和引用内容后再试。
+- 被拒绝的工具调用不再显示绿色对勾；点数最多显示两位小数；云端任务超过 50 条时显示「50+」。
+- 注册和激活页面跟随界面语言。
+
+- The free cloud model works again. When it is slow, a notice above the composer offers a faster paid cloud model: one click to top up compute credits or switch.
+- omicOS Cloud now comes first in the model picker.
+- When a reply stops because of content filtering, the error card says so and suggests checking the question and quoted content before retrying.
+- A refused tool call no longer shows a green check, credits show at most two decimals, and more than 50 cloud tasks read "50+".
+- The sign-up and activation screens follow the interface language.
+
 ## 0.3.61 — 2026-12-21
 
 - 新执行模式「智能审核」：日常安全的操作自动放行，有风险的先由本轮对话的模型审一次；花钱、对外发消息、推送或发布、大范围删除仍然问你（你点过「本会话允许」的除外）。每个自动决定都在对话里留一条，模式按钮旁显示批准和拦下的次数。配合 Core 0.5.38 及以上。
