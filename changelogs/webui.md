@@ -10,6 +10,14 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.63 — 2026-12-22
+
+- 模型选择里不再逐条列出付费云模型的价格（价格在设置里看，余额在输入框右下角）；免费和付费云模型用颜色区分：免费是青绿色，付费是金色。
+- 免费云模型的上下文按它真实的 512K 计算，用量显示更准，长对话不会过早压缩。
+
+- The model picker no longer lists each paid cloud model's prices (see Settings for prices; your balance is at the bottom right of the composer). Free and paid cloud models are told apart by colour: teal for free, gold for paid.
+- The free cloud model's context now counts against its real 512K window, so usage reads correctly and long chats are not compacted early.
+
 ## 0.3.62 — 2026-12-22
 
 - 免费云模型恢复可用。它回复慢的时候，输入框上方会提示：充值云算力点数后可以换用更快的付费云模型，点一下就去充值或切换。
