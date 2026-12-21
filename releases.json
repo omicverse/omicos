@@ -1610,10 +1610,22 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.62",
+    "latest": "0.3.63",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.63",
+        "date": "2026-12-22",
+        "zh": [
+          "模型选择里不再逐条列出付费云模型的价格（价格在设置里看，余额在输入框右下角）；免费和付费云模型用颜色区分：免费是青绿色，付费是金色。",
+          "免费云模型的上下文按它真实的 512K 计算，用量显示更准，长对话不会过早压缩。"
+        ],
+        "en": [
+          "The model picker no longer lists each paid cloud model's prices (see Settings for prices; your balance is at the bottom right of the composer). Free and paid cloud models are told apart by colour: teal for free, gold for paid.",
+          "The free cloud model's context now counts against its real 512K window, so usage reads correctly and long chats are not compacted early."
+        ]
+      },
       {
         "version": "0.3.62",
         "date": "2026-12-22",
