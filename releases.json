@@ -2,10 +2,30 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.38",
+    "latest": "0.5.39",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.39",
+        "date": "2026-12-21",
+        "zh": [
+          "安全：模型想读登录令牌、密钥或 env 文件时，「可执行」和「智能审核」都会先问你，不交给审核模型判断；对 `~/.omicos` 的通配、整目录复制或打包也一样。",
+          "云算力：规格和推荐结果直接带上你的可用点数，模型不用再去翻本机文件。提交任务时默认「跑完回来汇报」，结果回传后原对话会说明产出和花了多少点。",
+          "每轮结束后的审阅不再卡一两分钟；你发了新消息，审阅会让路。",
+          "一轮进行中切换执行模式，从这一轮的下一个操作开始生效。配合 webui 0.3.62 及以上。",
+          "智能审核能读懂 `python3 - <<EOF` 这种内联脚本，不再一律交给你确认。",
+          "Gemini、Antigravity 列模型被拒绝时返回清楚的错误，不再报 500；诊断里会记录脱敏后的模型请求失败。"
+        ],
+        "en": [
+          "Security: when the model tries to read a login token, key or env file, both \"can execute\" and Smart review ask you first instead of letting the reviewer model decide. The same goes for globs over `~/.omicos` and for copying or archiving the whole folder.",
+          "Cloud compute: the catalog and recommendations now include your available points, so the model no longer goes looking on disk. Submitting a task now reports back by default: when the results are in, the original chat says what it produced and how many points it cost.",
+          "The review after each turn no longer holds things up for a minute or two, and it gives way when you send a new message.",
+          "Switching the execution mode while a turn runs takes effect from that turn's next step. Works with webui 0.3.62 or later.",
+          "Smart review now reads inline scripts like `python3 - <<EOF` instead of always asking you.",
+          "When Gemini or Antigravity refuses a model listing, OmicOS returns a clear error instead of a 500, and diagnostics record model request failures with secrets removed."
+        ]
+      },
       {
         "version": "0.5.38",
         "date": "2026-12-21",
