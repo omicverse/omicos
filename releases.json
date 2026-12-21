@@ -1570,10 +1570,22 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.59",
+    "latest": "0.3.60",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.60",
+        "date": "2026-12-21",
+        "zh": [
+          "对话：很宽的 Markdown 表格可以左右滚动查看，不再撑出消息区。",
+          "工作台：右侧栏默认宽度按窗口大小来定，给对话留出更多空间；你拖动过的宽度照旧保留。"
+        ],
+        "en": [
+          "Chats: wide Markdown tables scroll sideways instead of spilling out of the message.",
+          "Workbench: the right panel now opens at a width based on the window size, leaving more room for the conversation; a width you dragged to is kept."
+        ]
+      },
       {
         "version": "0.3.59",
         "date": "2026-12-20",
