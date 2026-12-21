@@ -10,6 +10,14 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.60 — 2026-12-21
+
+- 对话：很宽的 Markdown 表格可以左右滚动查看，不再撑出消息区。
+- 工作台：右侧栏默认宽度按窗口大小来定，给对话留出更多空间；你拖动过的宽度照旧保留。
+
+- Chats: wide Markdown tables scroll sideways instead of spilling out of the message.
+- Workbench: the right panel now opens at a width based on the window size, leaving more room for the conversation; a width you dragged to is kept.
+
 ## 0.3.59 — 2026-12-20
 
 - Bot 唤醒：自动唤醒暂停时会写明原因，可以一键恢复；能看到近几天自动回合的结果，还能给每个 Bot 设每日 token 上限。
