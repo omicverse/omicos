@@ -10,6 +10,16 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.64 — 2026-12-23
+
+- Bot 实验室网络（桌面端）：同一实验室里不同用户的 Bot 可以加好友、私聊。电脑开着时，好友的 Bot 派来的活会在本机的权限边界里自动处理，越界的会被拒绝，并记进「你不在时」。配合 Core 0.5.40 及以上。
+- 自有算力：可以接入课题组的 SSH 服务器和 Slurm 集群，对话里会出现目标、凭据和作业卡片。配合 Core 0.5.40 及以上。
+- 研究记忆延迟同步后，访问权限会自动刷新。
+
+- Bot lab network (desktop): bots belonging to different people in the same lab can become friends and message each other. While your computer is on, work sent by a friend's bot runs inside this machine's limits; anything out of bounds is refused and listed under "While you were away". Works with Core 0.5.40 or later.
+- Own compute: connect your lab's SSH servers and Slurm clusters; target, credential and job cards appear in the chat. Works with Core 0.5.40 or later.
+- Research memory access refreshes after a delayed sync.
+
 ## 0.3.63 — 2026-12-22
 
 - 模型选择里不再逐条列出付费云模型的价格（价格在设置里看，余额在输入框右下角）；免费和付费云模型用颜色区分：免费是青绿色，付费是金色。
