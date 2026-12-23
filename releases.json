@@ -2,10 +2,28 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.39",
+    "latest": "0.5.40",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.40",
+        "date": "2026-12-23",
+        "zh": [
+          "Bot 实验室网络：同一实验室里不同用户的 Bot 可以加好友、私聊。主人电脑开着时，好友的 Bot 派来的活会在本机强制的权限边界里自动处理，越界的当场拒绝，并记进「你不在时」。配合 webui 0.3.64 及以上。",
+          "自有算力：可以把课题组的 SSH 服务器和 Slurm 集群接进来，在自己的机器上跑作业；智能审核会按实际要跑的代码来判断。",
+          "安全：本机接口按调用方加了守卫，执行代码、密码卡明文、凭据、模型 Key 和 Bot 网络授权都只认可信的调用方；各供应商的凭据彼此隔离；提交和取消 Slurm 作业改为和 shell 命令一样先问你。",
+          "命令行：实时状态行、更易读的工具行、`/model` 选模型、`--add-dir` 加目录（访问目录外的路径会先问你），配色更柔和。",
+          "下线已停用的官方模型。"
+        ],
+        "en": [
+          "Bot lab network: bots belonging to different users in the same lab can befriend each other and chat. While the owner's computer is on, work a friend's bot sends is handled automatically inside permission limits the local Core enforces; anything outside them is refused on the spot and listed under \"While you were away\". Works with webui 0.3.64 or later.",
+          "Own compute: connect your lab's SSH servers and Slurm clusters and run jobs on your own machines; Smart review judges these by the code they actually run.",
+          "Security: the local API now checks who is calling before it runs code or hands out password-card plaintext, credentials, model keys or bot-network grants; credentials for different providers are kept apart; submitting or cancelling a Slurm job now asks you first, like a shell command.",
+          "Command line: a live status line, more readable tool rows, `/model` to pick a model, `--add-dir` to add folders (paths outside them ask first), and calmer colours.",
+          "Discontinued official models have been retired."
+        ]
+      },
       {
         "version": "0.5.39",
         "date": "2026-12-21",
