@@ -10,6 +10,14 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.66 — 2026-12-24
+
+- 订阅生命科学、材料科学或人文社科的会员，同期赠送同等级的「泛 AI4S」会员，随原会员一起续期和到期。
+- Pro 及以上会员每次付费开通或续费，赠送 1000 点云算力。
+
+- A life science, materials or humanities membership now includes General AI4S at the same tier, renewing and ending with it.
+- Pro and higher memberships come with 1,000 compute credits on every paid purchase or renewal.
+
 ## 0.3.65 — 2026-12-24
 
 - 付费云模型改成红色，并换上模型厂商的 logo（DeepSeek、Qwen、GLM 等），右下角带一个金币角标，和免费云模型一眼就能分开。
