@@ -10,6 +10,12 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.67 — 2026-12-24
+
+- 为付费云模型生图做好准备：出图前会先弹出一张确认卡片，写明张数和要扣的点数，你同意后才扣点；没出图时会说明原因，以及有没有扣点。这项功能要等后台为你的账号开放后才会出现。
+
+- Ready for paid cloud image generation: before anything is drawn, a card shows the number of images and the points it will cost, and nothing is charged until you agree. When no image arrives, it says why and whether you were charged. It appears once it is switched on for your account.
+
 ## 0.3.66 — 2026-12-24
 
 - 订阅生命科学、材料科学或人文社科的会员，同期赠送同等级的「泛 AI4S」会员，随原会员一起续期和到期。
