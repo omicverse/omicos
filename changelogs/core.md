@@ -9,6 +9,12 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.41 — 2026-12-24
+
+- 付费云模型生图：模型要用付费云模型画图时，会先弹一张确认卡片，写明张数和点数；你同意后才按张冻结点数，出图后结算，没出图不扣点。各种权限模式、命令行和 Bot 里都会先问你，无人值守时直接拒绝。要等后台为你的账号开放后才能用，配合 webui 0.3.67 及以上。
+
+- Paid cloud image generation: before the model draws with a paid cloud model, a card shows the number of images and the points. Points are held per image only after you agree, settled when the images arrive, and nothing is charged if they don't. Every permission mode, the command line and bots ask first, and unattended runs are refused. It becomes available once it is switched on for your account, and works with webui 0.3.67 or later.
+
 ## 0.5.40 — 2026-12-23
 
 - Bot 实验室网络：同一实验室里不同用户的 Bot 可以加好友、私聊。主人电脑开着时，好友的 Bot 派来的活会在本机强制的权限边界里自动处理，越界的当场拒绝，并记进「你不在时」。配合 webui 0.3.64 及以上。
