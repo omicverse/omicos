@@ -2,10 +2,28 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.41",
+    "latest": "0.5.42",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.42",
+        "date": "2026-12-26",
+        "zh": [
+          "新功能「定时任务」：让一段指令按时自动运行，可以设成一次、每隔 N 分钟、每天或每周几点。每次运行新开一个对话并记入运行历史；电脑睡眠期间错过的运行，醒来后最多补跑一次并写明漏了几次；上一次还没跑完就跳过这次；需要批准时停下来提醒你；连续失败会自动暂停。只在电脑开着、没有睡眠并且联网时运行。在对话里让模型建的任务要你确认才生效。配合 webui 0.3.68 及以上。",
+          "在模型列表里隐藏单个模型，现在会保存下来。",
+          "SSH 上传和下载按对方还没确认的数据量控速；SSH 回放导出会照顾传输进度和上游错误。",
+          "套餐和额度：MiniMax 全局用量的读取更准；Step Plan 不再查询按量余额；智谱、Kimi、OpenRouter 的额度显示和认证失败处理更稳。",
+          "修复：兼容接口上的 GPT 不再误报连接失败；图表回放保持只读；没有技能白名单的智能体，写代码前会先查一次技能目录。"
+        ],
+        "en": [
+          "New: Scheduled tasks. Run an instruction once, every N minutes, daily or weekly at a set time. Each run opens a fresh chat and is kept in the run history. Runs missed while the computer slept catch up at most once on wake, with a note of how many were missed; a run is skipped if the previous one is still going; a run that needs approval stops and tells you; repeated failures pause the task. Tasks run only while the computer is on, awake and online. A task the model proposes in chat takes effect only after you confirm it. Works with webui 0.3.68 or later.",
+          "Hiding a single model in the model picker is now saved.",
+          "SSH uploads and downloads are paced by how much data the other side has not yet acknowledged, and SSH replay exports respect transfer progress and upstream errors.",
+          "Plans and quotas: more accurate MiniMax usage, no pay-as-you-go balance requests for Step Plan, and steadier quota and sign-in failure handling for Zhipu, Kimi and OpenRouter.",
+          "Fixes: no more false GPT connection failures on compatible endpoints, figure replay stays read-only, and an agent without a skill whitelist checks the skill catalog once before writing code."
+        ]
+      },
       {
         "version": "0.5.41",
         "date": "2026-12-24",
