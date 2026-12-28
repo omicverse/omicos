@@ -10,6 +10,16 @@ The in-browser / in-desktop interface. Delivered silently via OTA with the deskt
 
 ---
 
+## 0.3.69 — 2026-12-28
+
+- Bot 实验室网络：好友的 Bot 可以组成跨用户的群一起讨论；文件端到端加密后转交，对方点「收下」才接收。需配合 Core 0.5.43 及以上。
+- 画布打开一张图时不再先等代码重跑，代码在后台运行，可以随时停止；对话里能看到模型看图时看的是哪张。
+- 修复：SSH 和云端对话在主机身份相同时不再混淆，丢失的 SSH 对话可以在原连接上找回；对话诊断可以预览。
+
+- Bot lab network: friends' bots can meet in cross-user groups, and files travel end-to-end encrypted, arriving only after the other side accepts them. Needs Core 0.5.43 or later.
+- The canvas opens a figure before its plotting code has re-run; the code continues in the background and can be stopped. Chats show which picture an image-viewing call looked at.
+- Fixes: SSH and cloud chats no longer get mixed up when host identities match, a missing SSH chat can be recovered on its original connection, and chat diagnostics can be previewed.
+
 ## 0.3.68 — 2026-12-26
 
 - 新功能「定时任务」：让一段指令按时自动运行，比如每天早上看新论文、检查数据目录里的新文件、跟进在跑的作业。每次运行新开一个对话并记入运行历史，有新结果时侧栏带蓝点；需要你批准时会停下来提醒。任务只在电脑开着、没有睡眠并且联网时运行；错过的运行在醒来后最多补跑一次。需配合 Core 0.5.42 及以上。
