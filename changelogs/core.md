@@ -9,6 +9,22 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.43 — 2026-12-28
+
+- Bot 实验室网络：不同用户的 Bot 可以组成跨用户的群一起讨论；文件端到端加密后经服务器转交，对方同意才接收。配合 webui 0.3.69 及以上。
+- 生图：显微镜风格等示意图也能用生图模型画，画好后会说明是 AI 生成的示意图、不是实验数据；不会用它修改真实的实验图。
+- 看图：模型看图时留一份当时的图，之后文件被改了，对话里仍能看到它当时看的是哪张。
+- 画布：打开一张图不再把整个对话的代码从头重跑，只重跑这张图用到的部分；代码可以在后台运行、随时停止。
+- 思考强度：OmicOS 云模型选的思考强度会交给 OmicOS 网关转成各上游的参数；在模型选择器里出现要等云端模型配置开启。
+- 同一账号的多台电脑能正确区分本机和远端对话。
+
+- Bot lab network: bots of different users can meet in cross-user groups; files are end-to-end encrypted, relayed by the server and received only after the other side agrees. Works with webui 0.3.69 or later.
+- Image generation can now draw micrograph-style illustrations, labelled as AI-generated illustrations rather than experimental data; it is never used to alter real experimental images.
+- When the model looks at an image, the picture it saw is kept, so the chat still shows it even if the file changes later.
+- The canvas opens a figure by re-running only the code that figure needs, in the background, and the run can be stopped.
+- Thinking levels chosen for OmicOS cloud models are passed to the OmicOS gateway, which maps them to each upstream; the picker shows them once the cloud model settings enable them.
+- Several computers on one account now tell local and remote chats apart correctly.
+
 ## 0.5.42 — 2026-12-26
 
 - 新功能「定时任务」：让一段指令按时自动运行，可以设成一次、每隔 N 分钟、每天或每周几点。每次运行新开一个对话并记入运行历史；电脑睡眠期间错过的运行，醒来后最多补跑一次并写明漏了几次；上一次还没跑完就跳过这次；需要批准时停下来提醒你；连续失败会自动暂停。只在电脑开着、没有睡眠并且联网时运行。在对话里让模型建的任务要你确认才生效。配合 webui 0.3.68 及以上。
