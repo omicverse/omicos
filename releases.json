@@ -1676,10 +1676,22 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.69",
+    "latest": "0.3.70",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.70",
+        "date": "2026-12-29",
+        "zh": [
+          "Bot：推翻一个假设后，依赖它的结论会标上「依据已推翻，要重新看」，提醒以卡片形式显示；群里负责审批的 Bot 连续批准的操作折成一行，点开可看每一条。",
+          "Bot：排队时会说明是自动轮次用完了还是今日 token 上限到了；token 上限可以填任意整数；添加订阅文件夹、论文或定时唤醒后列表马上更新。"
+        ],
+        "en": [
+          "Bots: when a claim is overturned, conclusions that rest on it are marked for another look and the notice shows as a card; a run of approvals in a group folds into one line you can expand.",
+          "Bots: a waiting Bot says whether it used up its automatic turns or hit today's token cap; the token cap takes any whole number; adding a watched folder, paper feed or schedule updates the list right away."
+        ]
+      },
       {
         "version": "0.3.69",
         "date": "2026-12-28",
