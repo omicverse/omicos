@@ -1696,10 +1696,28 @@
   },
   "webui": {
     "name": "omicos webui",
-    "latest": "0.3.70",
+    "latest": "0.3.71",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/webui.md",
     "github_releases": null,
     "releases": [
+      {
+        "version": "0.3.71",
+        "date": "2027-01-01",
+        "zh": [
+          "新增「论文修改」工具：导入论文各版本和审稿意见，逐条对照原稿整理，补分析、核对证据，起草给审稿人的回复，投稿前有检查清单；在对话里提到审稿回复时会提示打开。",
+          "更多界面文字跟随语言设置：工作台、模型设置、笔记本、定时消息、云任务、订阅、个人资料、AnnData、套餐、结账、发票、登录、算力和对话。",
+          "桌面各处的算力点数统一显示两位小数；输出速度面板不再在最后一次读数标签切换时抖动。",
+          "长时间回复期间实时对话内容的更新不再拖慢界面；较旧的 WebView 也能导入和预览 PDF；本机恢复验证通过后，过时的升级提示会自动消失。",
+          "发消息时沿用当前对话选中的模型和本地端点；无密钥的本地端点需要 Core 0.5.45 及以上。"
+        ],
+        "en": [
+          "New manuscript revision tool: load your paper versions and the reviewers' comments, match each comment with the manuscript, add analyses and check the evidence, draft the replies, and run a pre-submission checklist. Chat suggests it when you mention a review.",
+          "More of the interface follows the language setting: workbench, model settings, notebook, scheduled messages, cloud tasks, subscriptions, profile, AnnData, plans, checkout, invoices, sign-in, compute and chat.",
+          "Compute credits show two decimals everywhere on desktop, and the output speed panel no longer jumps when its last reading label changes.",
+          "Live updates during long replies no longer slow the interface down, PDFs can be imported and previewed in older webviews too, and outdated upgrade prompts go away once the local kernel is verified as recovered.",
+          "Messages keep using the model and local endpoint selected for the conversation; keyless local endpoints need Core 0.5.45 or later."
+        ]
+      },
       {
         "version": "0.3.70",
         "date": "2026-12-29",
