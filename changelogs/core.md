@@ -9,6 +9,16 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.45 — 2027-01-01
+
+- 模型：自己配置的 OpenAI 兼容模型服务，地址在本机（localhost、127.0.0.1）时，不填 API Key 也能聊天。
+- 对话里的图：Markdown 图片链接里路径带转义的括号、空格等标点时，也能按原来的文件名找到图，不再显示不出来。
+- 委派：任务派给子对话处理时，子对话已经返回的结果不再丢失。
+
+- A model service you configured yourself (OpenAI-compatible) at a local address (localhost, 127.0.0.1) can now be used for chat without an API key.
+- Chat images: Markdown image links whose paths contain escaped parentheses, spaces or other punctuation are now resolved to the original file name instead of failing to display.
+- Delegation: results a child conversation has already returned are no longer lost when a task is handed off to it.
+
 ## 0.5.44 — 2027-01-01
 
 - 机器人：没有单独选模型的机器人，处理群聊、定时任务和其他机器人派来的活时，不再一律用内核默认模型（默认 key 没余额时每一轮都会报 402），改用你上次给它选的模型，没有的话用你上次给任何机器人选的模型。
