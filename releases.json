@@ -2,10 +2,24 @@
   "$comment": "Generated from releases/ by scripts/release-notes.mjs — do not edit. Source: https://github.com/omicverse/omicos",
   "core": {
     "name": "omicos-core",
-    "latest": "0.5.44",
+    "latest": "0.5.45",
     "changelog": "https://github.com/omicverse/omicos/blob/main/changelogs/core.md",
     "github_releases": "https://github.com/omicverse/omicos/releases?q=core-",
     "releases": [
+      {
+        "version": "0.5.45",
+        "date": "2027-01-01",
+        "zh": [
+          "模型：自己配置的 OpenAI 兼容模型服务，地址在本机（localhost、127.0.0.1）时，不填 API Key 也能聊天。",
+          "对话里的图：Markdown 图片链接里路径带转义的括号、空格等标点时，也能按原来的文件名找到图，不再显示不出来。",
+          "委派：任务派给子对话处理时，子对话已经返回的结果不再丢失。"
+        ],
+        "en": [
+          "A model service you configured yourself (OpenAI-compatible) at a local address (localhost, 127.0.0.1) can now be used for chat without an API key.",
+          "Chat images: Markdown image links whose paths contain escaped parentheses, spaces or other punctuation are now resolved to the original file name instead of failing to display.",
+          "Delegation: results a child conversation has already returned are no longer lost when a task is handed off to it."
+        ]
+      },
       {
         "version": "0.5.44",
         "date": "2027-01-01",
