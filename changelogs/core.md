@@ -9,6 +9,16 @@ The analysis kernel / runtime (`omicos` CLI, bundled in the desktop app). The bu
 
 ---
 
+## 0.5.46 — 2027-01-02
+
+- 对话里可以直接出现数据卡片和小型示意图：支持的客户端（webui 0.3.73 及以上）会告诉内核它能显示这类卡片，模型就会在合适时用它来呈现数值、状态和简单图示；老客户端、命令行、Bot 和 IM 渠道不受影响。
+- Bot 的笔记本写满后，溢出的笔记会移进可搜索的归档，之后可以恢复或删除。
+- 论文修改工具使用的纯文本模型请求现在由内核提供，网页端会先确认内核支持再发请求。
+
+- Replies can include data cards and small diagrams inline: clients that can show them (webui 0.3.73 or later) tell the Core so, and the model then uses them for numbers, status and simple visuals when it helps. Older clients, the command line, bots and IM channels are unaffected.
+- When a bot's notebook is full, overflowing notes move into a searchable archive, from which they can be restored or deleted.
+- The text-only model request used by the manuscript revision tool is now served by the Core, and the web app checks that the Core supports it before sending.
+
 ## 0.5.45 — 2027-01-01
 
 - 模型：自己配置的 OpenAI 兼容模型服务，地址在本机（localhost、127.0.0.1）时，不填 API Key 也能聊天。
